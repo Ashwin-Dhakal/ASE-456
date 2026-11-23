@@ -58,4 +58,4 @@ Laerning UI [Multiscreen ListTile, ListView, DropDown, Input forms], CRUD Operat
 
 **App 14: Cloud App**
 
-Laerning UI [Routes, Animations], Registartion, Authentication, Data storage in Cloud using Firebase Firestore.
+Laerning UI [Routes, Animations, Refactoring, Optimizing], Registartion, Authentication, Data storage in Cloud using Firebase Firestore.
