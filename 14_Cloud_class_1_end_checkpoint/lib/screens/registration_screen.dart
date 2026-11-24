@@ -10,6 +10,14 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.white,
+      floatingActionButtonLocation: FloatingActionButtonLocation.centerFloat,
+      floatingActionButton: IconButton(
+        icon: Icon(Icons.home),
+        color: Colors.blueAccent,
+        onPressed: () {
+          Navigator.pop(context);
+        },
+      ),
       body: Padding(
         padding: EdgeInsets.symmetric(horizontal: 24.0),
         child: Column(
